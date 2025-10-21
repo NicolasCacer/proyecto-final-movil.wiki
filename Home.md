@@ -1,1 +1,1 @@
-[Análisis de Arquitectura](https://github.com/NicolasCacer/proyecto-final-movil/wiki/Home/_edit)
+[Análisis de Arquitectura](https://github.com/NicolasCacer/proyecto-final-movil/wiki/An%C3%A1lisis-de-Aquitectura)
