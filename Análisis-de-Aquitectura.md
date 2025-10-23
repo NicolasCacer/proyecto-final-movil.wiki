@@ -1,25 +1,38 @@
 # Criterios de éxito
 * Las rutinas de ejercicio deben ser personalizables en su totatlidad, utilizando un chatbot con IA. Las respuestas de las IA debe darse en menos de 5 segundos el 95% de las veces.
-* Las rutinas se pueden realizar en tiempo real con otros usuarios, la comunicación debe ser clara, efectiva y las llamadas no pueden tardar más de 3 segundos en cargar el 95% de las veces.
+* Las rutinas se pueden realizar en tiempo real con otros usuarios y la información entre usuarios no puede tardar más de 3 segundos en cargar el 95% de las veces.
 * La app debe cargar toda la información almacenada en las bases de datos en menos de 2 segundos el 95% de las veces.
+* Las respuestas de el chatbot no pueden tardar más de 5 segundos en cargar el 95% de las veces.
+* El escaner de imagenes no puede tardar más de 3 segundos en leer los códigos de barra el 95% de las veces.
+* Obtener la información de los alimentos escaneados no puede tardar más de 4 segundos el 95% de las veces.
+* El registro de la información de los alimentos escaneados no puede tardar más de 3 segundos el 95% de las veces.
+* El renderizado de la aplicación no puede tardar más de 2 segundos el 95% de las veces.
+* La actualización de la información del perfil no debe tardar más de 5 segundo en reflejarse a través de toda la aplicación el 95% de las veces.
+* El tracking de las postura durante el ejercicio no debe tardar más de 2 segundos en reconocer la postura el 95% de las veces.
+* El registro y envio de información del formulario de registro se debe realizar en menos de 2 segundos el 95% de las veces.
+* El inicio de sesión de la apliciación debe realizarce en no más de 2 segundos el 95% de las veces.
 
 # Historias de usuario
 
-* Como usuario, quiero crear un perfil con mis objetivos y nivel físico, para que la app genere una rutina personalizada.
-* Como usuario, quiero recibir nuevas rutinas adaptadas a mi progreso, para mejorar continuamente.
-* Como usuario, quiero competir con amigos en retos semanales, para motivarme y seguir entrenando.
-* Como usuario, quiero ver mi historial y métricas de progreso, para medir mis logros.
-* Como usuario, quiero recibir notificaciones y recordatorios de mis entrenamientos.
+* Historias de usuario y más información en [Trello](https://trello.com/b/SoERbZTQ/proyecto-gym)
 
 # Requerimientos
 
 Funcionales:
 
 * Registro y autenticación de usuarios (Supabase Auth).
-* Generación de rutinas con IA (puede ser un servicio externo o un modelo en el backend).
-* Dashboard de progreso y métricas.
-* Retos y ranking social (real-time con Supabase Realtime).
-* Notificaciones push.
+* Generación de rutinas con IA (API externa).
+* Chatbot con IA especializada en ejercicio (API externa)
+* Dashboard de progreso y métricas en el perfil.
+* Retos y rachas.
+* Escaneo de codigos de barra de alimentos.
+* Almacenamiento de alimentos escaneados
+* Menu prinicipal con sugerencias diarias de ejercicios y dietas diarias.
+* Tracking de movimiento para correción de técnica
+* Entrenamientos conjuntos
+* Suscipciones y pagos
+* Edición de perfil
+* Edición de modo y apariencia
 
 No funcionales:
 
