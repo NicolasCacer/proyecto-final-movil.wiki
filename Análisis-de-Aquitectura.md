@@ -22,32 +22,33 @@ Funcionales:
 
 * Registro y autenticación de usuarios (Supabase Auth).
 * Generación de rutinas con IA (API externa).
-* Chatbot con IA especializada en ejercicio (API externa)
+* Chat bot con IA especializada en ejercicio (API externa)
 * Dashboard de progreso y métricas en el perfil.
 * Retos y rachas.
-* Escaneo de codigos de barra de alimentos.
-* Almacenamiento de alimentos escaneados
-* Menu prinicipal con sugerencias diarias de ejercicios y dietas diarias.
-* Tracking de movimiento para correción de técnica
+* Escaneo de códigos de barra de alimentos.
+* Almacenamiento de alimentos escaneados.
+* Menú principal con sugerencias diarias de ejercicios y dietas diarias.
+* Tracking de movimiento para corrección de técnica
 * Entrenamientos conjuntos
-* Suscipciones y pagos
+* Suscripciones y pagos
 * Edición de perfil
 * Edición de modo y apariencia
 
 No funcionales:
 
 * Compatibilidad con Expo Go y React Native.
-* Backend escalable con Supabase (PostgreSQL + Realtime).
-* Persistencia de datos segura y encriptada.
+* Backend escalable con Supabase (PostgreSQL + Real time).
+* Persistencia de datos segura.
 * Baja latencia para interacción en tiempo real.
-* Soporte multilingüe si se desea expansión.
+* Almacenamiento local y en nube.
 
 # Riesgos
 * Desempeño de la IA: Si el modelo tarda mucho en generar rutinas, la UX se ve afectada.
 * Escalabilidad de la interacción social: Supabase Realtime puede tener límites si hay miles de usuarios simultáneos.
 * Compatibilidad con Expo Go: Algunas librerías nativas pueden requerir eject.
-* Seguridad y privacidad: Manejo de datos sensibles (edad, peso, historial de salud) requiere cumplimiento normativo.
+* Privacidad: Manejo de datos sensibles (edad, peso, historial de salud) requiere cumplimiento normativo.
 * Dependencia de servicios externos: Si la IA está en un API de terceros, la disponibilidad y costo son factores críticos.
+* Seguridad: ataques cibernéticos a la aplicación o las bases de datos
 
 # Limitaciones
 * Expo Go tiene restricciones para librerías nativas avanzadas, como modelos de IA en el dispositivo.
@@ -56,4 +57,4 @@ No funcionales:
 * Funcionalidades offline serán limitadas a datos previamente descargados.
 
 # Modelo de Cliente-Servidor
-<img width="811" height="510" alt="image" src="https://github.com/user-attachments/assets/4b6c58b5-b99f-4d73-acfd-b99aa9856a8a" />
+<img width="989" height="636" alt="image" src="https://github.com/user-attachments/assets/f80ebbf9-bd62-479d-9571-805a08f3633c" />
