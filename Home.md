@@ -1,11 +1,11 @@
-En este wiki se encuentra la información del proyecto:
-
-* [Análisis de Arquitectura](https://github.com/NicolasCacer/proyecto-final-movil/wiki/An%C3%A1lisis-de-Aquitectura)
-* [Diseño en FIGMA](https://www.figma.com/design/3HuzzzEKVk5raeRwXu5Y4i/Gym?node-id=0-1&t=qrYCoTVkPE7bFZdl-1)
-
 ## 📱 Descripción General
 
 **GymCol** es una aplicación móvil de fitness desarrollada con Expo/React Native que combina entrenamientos personalizados, seguimiento nutricional y recomendaciones impulsadas por IA (Gemini).
+
+En esta wiki se encuentra toda la información del proyecto, adicionalmente un análisis separado de la arquitectura y Figma:
+
+* [Análisis de Arquitectura](https://github.com/NicolasCacer/proyecto-final-movil/wiki/An%C3%A1lisis-de-Aquitectura)
+* [Diseño en FIGMA](https://www.figma.com/design/3HuzzzEKVk5raeRwXu5Y4i/Gym?node-id=0-1&t=qrYCoTVkPE7bFZdl-1)
 
 ---
 
