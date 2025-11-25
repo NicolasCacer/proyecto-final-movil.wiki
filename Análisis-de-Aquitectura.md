@@ -1,4 +1,4 @@
-# Criterios de éxito
+# Criterios de éxito (bajo las condiciones adecuadas de conexión y de dispositivos)
 * Las rutinas de ejercicio deben ser personalizables en su totalidad, utilizando un ayudante de IA. Las respuestas de las IA debe darse en menos de 10 segundos el 95% de las veces.
 * Las rutinas se pueden realizar en tiempo real con otros usuarios y la información entre usuarios no puede tardar más de 3 segundos en cargar el 95% de las veces.
 * La app debe cargar toda la información almacenada en las bases de datos en menos de 2 segundos el 95% de las veces.
