@@ -1,16 +1,15 @@
 # Criterios de éxito
-* Las rutinas de ejercicio deben ser personalizables en su totatlidad, utilizando un chatbot con IA. Las respuestas de las IA debe darse en menos de 5 segundos el 95% de las veces.
+* Las rutinas de ejercicio deben ser personalizables en su totalidad, utilizando un ayudante de IA. Las respuestas de las IA debe darse en menos de 10 segundos el 95% de las veces.
 * Las rutinas se pueden realizar en tiempo real con otros usuarios y la información entre usuarios no puede tardar más de 3 segundos en cargar el 95% de las veces.
 * La app debe cargar toda la información almacenada en las bases de datos en menos de 2 segundos el 95% de las veces.
-* Las respuestas de el chatbot no pueden tardar más de 5 segundos en cargar el 95% de las veces.
-* El escaner de imagenes no puede tardar más de 3 segundos en leer los códigos de barra el 95% de las veces.
-* Obtener la información de los alimentos escaneados no puede tardar más de 4 segundos el 95% de las veces.
+* Las respuestas de el chat bot no pueden tardar más de 8 segundos en cargar el 95% de las veces.
+* El escáner de imágenes no puede tardar más de 3 segundos en leer los códigos de barra el 95% de las veces.
+* Obtener la información de los alimentos escaneados no puede tardar más de 8 segundos el 95% de las veces.
 * El registro de la información de los alimentos escaneados no puede tardar más de 3 segundos el 95% de las veces.
 * El renderizado de la aplicación no puede tardar más de 2 segundos el 95% de las veces.
-* La actualización de la información del perfil no debe tardar más de 5 segundo en reflejarse a través de toda la aplicación el 95% de las veces.
-* El tracking de las postura durante el ejercicio no debe tardar más de 2 segundos en reconocer la postura el 95% de las veces.
-* El registro y envio de información del formulario de registro se debe realizar en menos de 2 segundos el 95% de las veces.
-* El inicio de sesión de la apliciación debe realizarce en no más de 2 segundos el 95% de las veces.
+* La actualización de la información del perfil no debe tardar más de 5 segundos en cargarse en la sección de perfil el 95% de las veces.
+* El registro y envío de información del formulario de registro se debe realizar en menos de 10 segundos el 95% de las veces.
+* El inicio de sesión de la aplicación debe realizarse en no más de 5 segundos el 95% de las veces.
 
 # Historias de usuario
 
