@@ -27,7 +27,6 @@ Funcionales:
 * Escaneo de códigos de barra de alimentos.
 * Almacenamiento de alimentos escaneados.
 * Menú principal con sugerencias diarias de ejercicios y dietas diarias.
-* Tracking de movimiento para corrección de técnica
 * Entrenamientos conjuntos
 * Suscripciones y pagos
 * Edición de perfil
